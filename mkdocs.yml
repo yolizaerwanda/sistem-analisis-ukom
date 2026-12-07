@@ -1,0 +1,36 @@
+site_name: Dokumentasi Sistem Analisis UKOM
+site_description: Dokumentasi penggunaan dan teknis Sistem Analisis UKOM
+
+theme:
+  name: material
+  language: id
+
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Aktifkan mode gelap
+
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Aktifkan mode terang
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - attr_list
+
+nav:
+  - Beranda: index.md
