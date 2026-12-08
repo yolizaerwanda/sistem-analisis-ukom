@@ -7,4 +7,3 @@ __pycache__/
 !.env.example
 credentials.json
 .vscode/
-docs/assets/images/

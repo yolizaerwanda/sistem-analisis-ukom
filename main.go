@@ -62,9 +62,6 @@ func main() {
 	router.GET("/login", handlers.ShowLogin)
 	router.POST("/login", handlers.ProcessLogin)
 	router.GET("/logout", handlers.Logout)
-
-	// Halaman Analisis kini memakai template yang sama dengan hasil analisis.
-	// Tanpa parameter, template menampilkan keadaan "belum ada hasil".
 	router.GET("/analisis", middleware.AuthRequired(), func(c *gin.Context) {
 		c.HTML(http.StatusOK, "hasil-analisis.html", gin.H{})
 	})

@@ -1,4 +1,4 @@
-# Sistem Analisis UKOM
+# **Sistem Analisis UKOM**
 
 Sistem Analisis UKOM merupakan aplikasi berbasis web yang digunakan untuk membantu pengelolaan dan analisis data peserta bimbingan belajar UKOM. Sistem ini menyediakan fitur untuk memproses data, menampilkan hasil analisis berdasarkan parameter tertentu, serta menyalin dan mengunduh hasil analisis.
 
@@ -28,21 +28,21 @@ Berikut merupakan fitur utama yang tersedia dalam Sistem Analisis UKOM:
 
 ### 1. Proses Analisis Data
 
-![proses-analisis](assets/images/proses-analisis.png)
+![proses-analisis](assets/images/analysis-process.png)
 
 Memproses data bimbingan belajar UKOM untuk menghasilkan informasi analisis yang dapat digunakan oleh Head of UKOM.
 
 ### 2. Filter Hasil Analisis
 
-![parameter-analisis](assets/images/parameter-analisis.png)
+![parameter-analisis](assets/images/analysis-parameters.png)
 
 Menampilkan hasil analisis berdasarkan parameter yang dipilih pengguna agar informasi yang ditampilkan sesuai dengan kebutuhan, baik zonasi peserta, persentase kehadiran, maupun pelaksanaan TO.
 
 ### 3. Salin dan Unduh Hasil Analisis
 
-![salin-analisis](assets/images/salin-analisis.png)
+![salin-analisis](assets/images/copy-button.png)
 
-![unduh-analisis](assets/images/unduh-analisis.png)
+![unduh-analisis](assets/images/download-analysis.png)
 
 Memudahkan pengguna untuk menyalin hasil analisis atau mengunduh seluruh maupun sebagian hasil analisis.
 
