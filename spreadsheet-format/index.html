@@ -1,0 +1,1957 @@
+
+<!doctype html>
+<html lang="id" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Dokumentasi penggunaan dan teknis Sistem Analisis UKOM">
+      
+      
+      
+      
+        <link rel="prev" href="../configuration/">
+      
+      
+        <link rel="next" href="../user-guide/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Format Spreadsheet - Dokumentasi Sistem Analisis UKOM</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#format-spreadsheet" class="md-skip">
+          Lewati ke isi
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Dokumentasi Sistem Analisis UKOM" class="md-header__button md-logo" aria-label="Dokumentasi Sistem Analisis UKOM" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Dokumentasi Sistem Analisis UKOM
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Format Spreadsheet
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Aktifkan mode gelap"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Aktifkan mode gelap" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Aktifkan mode terang"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Aktifkan mode terang" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Cari" placeholder="Cari" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Cari">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Kosongkan" aria-label="Kosongkan" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Mempersiapkan pencarian
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigasi" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Dokumentasi Sistem Analisis UKOM" class="md-nav__button md-logo" aria-label="Dokumentasi Sistem Analisis UKOM" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Dokumentasi Sistem Analisis UKOM
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Beranda
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Instalasi Sistem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../configuration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Konfigurasi Sistem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Format Spreadsheet
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Format Spreadsheet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Daftar isi">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Daftar isi
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-format-judul-laporan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Format Judul Laporan
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Format Judul Laporan">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-format-judul" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Format Judul
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-aturan-pembacaan-judul" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Aturan Pembacaan Judul
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-contoh-judul-benar-dan-salah" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Contoh Judul Benar dan Salah
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-header-atau-kolom-wajib" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Header atau Kolom Wajib
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Header atau Kolom Wajib">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-daftar-header-wajib" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Daftar Header Wajib
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-aturan-pembacaan-header" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Aturan Pembacaan Header
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-contoh-header-yang-benar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Contoh Header yang Benar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-contoh-header-yang-salah" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 Contoh Header yang Salah
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-format-kolom-to" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Format Kolom TO
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Format Kolom TO">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-nama-kolom-yang-dikenali" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Nama Kolom yang Dikenali
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-cara-sistem-mengenali-to-aktif" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Cara Sistem Mengenali TO Aktif
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-contoh-format-kolom-to-yang-benar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Contoh Format Kolom TO yang Benar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-contoh-nama-kolom-to-yang-salah" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 Contoh Nama Kolom TO yang Salah
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-format-kolom-kehadiran" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Format Kolom Kehadiran
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Format Kolom Kehadiran">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-format-nilai-kehadiran" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Format Nilai Kehadiran
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-contoh-struktur-spreadsheet-yang-benar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Contoh Struktur Spreadsheet yang Benar
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Contoh Struktur Spreadsheet yang Benar">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-judul-laporan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 Judul Laporan
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-tabel-data-peserta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 Tabel Data Peserta
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-keterangan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 Keterangan
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-contoh-struktur-spreadsheet-yang-salah" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Contoh Struktur Spreadsheet yang Salah
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Contoh Struktur Spreadsheet yang Salah">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-judul-laporan-tidak-sesuai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 Judul Laporan Tidak Sesuai
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-header-wajib-tidak-sesuai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 Header Wajib Tidak Sesuai
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63-nama-kolom-to-tidak-sesuai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 Nama Kolom TO Tidak Sesuai
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#64-format-nilai-tidak-sesuai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.4 Format Nilai Tidak Sesuai
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-catatan-sebelum-spreadsheet-diproses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Catatan Sebelum Spreadsheet Diproses
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../user-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Panduan Pengguna
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arsitektur Sistem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Model Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../process-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Alur Proses
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../business-rule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Aturan Bisnis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../routes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Daftar Rute
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limitations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Keterbatasan Sistem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Daftar isi">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Daftar isi
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-format-judul-laporan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Format Judul Laporan
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Format Judul Laporan">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-format-judul" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Format Judul
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-aturan-pembacaan-judul" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Aturan Pembacaan Judul
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-contoh-judul-benar-dan-salah" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Contoh Judul Benar dan Salah
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-header-atau-kolom-wajib" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Header atau Kolom Wajib
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Header atau Kolom Wajib">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-daftar-header-wajib" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Daftar Header Wajib
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-aturan-pembacaan-header" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Aturan Pembacaan Header
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-contoh-header-yang-benar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Contoh Header yang Benar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-contoh-header-yang-salah" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 Contoh Header yang Salah
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-format-kolom-to" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Format Kolom TO
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Format Kolom TO">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-nama-kolom-yang-dikenali" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Nama Kolom yang Dikenali
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-cara-sistem-mengenali-to-aktif" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Cara Sistem Mengenali TO Aktif
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-contoh-format-kolom-to-yang-benar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Contoh Format Kolom TO yang Benar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-contoh-nama-kolom-to-yang-salah" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 Contoh Nama Kolom TO yang Salah
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-format-kolom-kehadiran" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Format Kolom Kehadiran
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Format Kolom Kehadiran">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-format-nilai-kehadiran" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Format Nilai Kehadiran
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-contoh-struktur-spreadsheet-yang-benar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Contoh Struktur Spreadsheet yang Benar
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Contoh Struktur Spreadsheet yang Benar">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-judul-laporan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 Judul Laporan
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-tabel-data-peserta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 Tabel Data Peserta
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-keterangan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 Keterangan
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-contoh-struktur-spreadsheet-yang-salah" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Contoh Struktur Spreadsheet yang Salah
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Contoh Struktur Spreadsheet yang Salah">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-judul-laporan-tidak-sesuai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 Judul Laporan Tidak Sesuai
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-header-wajib-tidak-sesuai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 Header Wajib Tidak Sesuai
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63-nama-kolom-to-tidak-sesuai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 Nama Kolom TO Tidak Sesuai
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#64-format-nilai-tidak-sesuai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.4 Format Nilai Tidak Sesuai
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-catatan-sebelum-spreadsheet-diproses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Catatan Sebelum Spreadsheet Diproses
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="format-spreadsheet"><strong>Format Spreadsheet</strong></h1>
+<p>Sistem Analisis UKOM menggunakan Google Spreadsheet sebagai sumber data peserta bimbingan belajar UKOM.</p>
+<p>Data pada spreadsheet akan diambil melalui Google Sheets API, kemudian diproses oleh sistem untuk menghasilkan analisis zona, kehadiran, dan pengerjaan TO.</p>
+<p>Agar proses pengambilan dan analisis data berjalan dengan benar, spreadsheet harus mengikuti format tertentu, terutama pada bagian:</p>
+<ol>
+<li>Judul laporan.</li>
+<li>Header atau nama kolom.</li>
+<li>Data peserta.</li>
+<li>Kolom nilai TO.</li>
+<li>Kolom kehadiran.</li>
+</ol>
+<h2 id="1-format-judul-laporan">1. Format Judul Laporan</h2>
+<p>Judul laporan digunakan oleh sistem untuk memperoleh metadata berupa periode, tahun, dan institusi.</p>
+<p>Sistem membaca judul laporan dari area <code>A1:Y3</code> pada spreadsheet.</p>
+<h3 id="11-format-judul">1.1 Format Judul</h3>
+<p>Judul laporan harus memuat dua informasi utama:</p>
+<ul>
+<li>Periode dan tahun.</li>
+<li>Nama institusi yang berada setelah kata <code>KERJASAMA</code> dan sebelum kata <code>DAN</code>.</li>
+</ul>
+<p>Format judul yang digunakan:</p>
+<div class="highlight"><pre><span></span><code>LAPORAN PERIODE [PERIODE] [TAHUN] KERJASAMA [NAMA INSTITUSI] DAN APPSKEP
+</code></pre></div>
+<p>Contoh judul:</p>
+<div class="highlight"><pre><span></span><code>LAPORAN PERIODE 2 2026 KERJASAMA INSTITUSI ABC DAN APPSKEP
+</code></pre></div>
+<p>Berdasarkan judul tersebut, sistem memperoleh metadata:</p>
+<table>
+<thead>
+<tr>
+<th>Metadata</th>
+<th>Hasil</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Periode</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Tahun</td>
+<td>2026</td>
+</tr>
+<tr>
+<td>Institusi</td>
+<td>INSTITUSI ABC</td>
+</tr>
+</tbody>
+</table>
+<h3 id="12-aturan-pembacaan-judul">1.2 Aturan Pembacaan Judul</h3>
+<p>Sistem menggunakan pola berikut untuk membaca periode dan tahun:</p>
+<div class="highlight"><pre><span></span><code>PERIODE\s+(\d+)\s+(\d{4})
+</code></pre></div>
+<p>Artinya:</p>
+<ul>
+<li>Kata <code>PERIODE</code> harus ditemukan.</li>
+<li>Setelahnya terdapat angka periode.</li>
+<li>Setelah angka periode terdapat tahun dengan empat digit.</li>
+<li>Urutan periode harus mendahului tahun.</li>
+</ul>
+<p>Untuk mengambil nama institusi, sistem membaca teks setelah <code>KERJASAMA</code> hingga sebelum <code>DAN</code>.</p>
+<h3 id="13-contoh-judul-benar-dan-salah">1.3 Contoh Judul Benar dan Salah</h3>
+<table>
+<thead>
+<tr>
+<th>Contoh Judul</th>
+<th>Hasil</th>
+<th>Keterangan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>LAPORAN PERIODE 2 2026 KERJASAMA INSTITUSI ABC DAN APPSKEP</code></td>
+<td>Benar</td>
+<td>Memuat periode, tahun, dan institusi.</td>
+</tr>
+<tr>
+<td><code>PERIODE 1 2026 KERJASAMA INSTITUSI XYZ DAN APPSKEP</code></td>
+<td>Benar</td>
+<td>Pola metadata terpenuhi.</td>
+</tr>
+<tr>
+<td><code>LAPORAN PERIODE 2 KERJASAMA INSTITUSI ABC DAN APPSKEP</code></td>
+<td>Salah</td>
+<td>Tahun tidak ditemukan.</td>
+</tr>
+<tr>
+<td><code>LAPORAN 2 2026 KERJASAMA INSTITUSI ABC DAN APPSKEP</code></td>
+<td>Salah</td>
+<td>Kata <code>PERIODE</code> tidak ditemukan.</td>
+</tr>
+<tr>
+<td><code>LAPORAN PERIODE 2026 2 KERJASAMA INSTITUSI ABC DAN APPSKEP</code></td>
+<td>Salah</td>
+<td>Urutan periode dan tahun tidak sesuai.</td>
+</tr>
+<tr>
+<td><code>LAPORAN PERIODE 2 2026 INSTITUSI ABC</code></td>
+<td>Salah</td>
+<td>Pola <code>KERJASAMA</code> dan <code>DAN</code> tidak ditemukan.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Catatan:</strong> Sistem tidak hanya membutuhkan judul yang terlihat rapi, tetapi juga pola teks yang sesuai dengan proses pembacaan metadata. Judul yang tidak memenuhi pola dapat menyebabkan proses analisis gagal.</p>
+<h2 id="2-header-atau-kolom-wajib">2. Header atau Kolom Wajib</h2>
+<p>Header merupakan nama kolom yang digunakan sistem untuk mengenali data peserta dan menentukan informasi yang akan dianalisis.</p>
+<p>Sistem mencari baris header pada data spreadsheet yang dibaca dari rentang <code>A:ZZ</code>.</p>
+<p>Terdapat lima header wajib yang harus tersedia.</p>
+<h3 id="21-daftar-header-wajib">2.1 Daftar Header Wajib</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">No.</th>
+<th>Nama Header</th>
+<th>Fungsi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td><code>NAMA LENGKAP</code></td>
+<td>Menyimpan nama peserta.</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td><code>ASAL INSTITUSI</code></td>
+<td>Menyimpan asal institusi peserta.</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td><code>BATCH</code></td>
+<td>Menentukan batch bimbingan belajar peserta.</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td><code>KEHADIRAN (%)</code></td>
+<td>Menyimpan persentase kehadiran peserta.</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td><code>RATA - RATA</code></td>
+<td>Menyimpan nilai rata-rata TO peserta.</td>
+</tr>
+</tbody>
+</table>
+<p>Kelima header tersebut wajib tersedia agar sistem dapat mengenali struktur data peserta.</p>
+<h3 id="22-aturan-pembacaan-header">2.2 Aturan Pembacaan Header</h3>
+<p>Sistem melakukan normalisasi nama header dengan:</p>
+<ol>
+<li>Menghapus spasi di awal dan akhir teks menggunakan <code>TrimSpace</code>.</li>
+<li>Mengubah teks menjadi huruf kapital menggunakan <code>ToUpper</code>.</li>
+</ol>
+<p>Dengan demikian, perbedaan penggunaan huruf besar dan kecil serta spasi di bagian awal atau akhir tidak menjadi masalah.</p>
+<p>Contohnya:</p>
+<table>
+<thead>
+<tr>
+<th>Header Spreadsheet</th>
+<th>Hasil Pembacaan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>NAMA LENGKAP</code></td>
+<td>Dikenali</td>
+</tr>
+<tr>
+<td><code>nama lengkap</code></td>
+<td>Dikenali</td>
+</tr>
+<tr>
+<td><code>Nama Lengkap</code></td>
+<td>Dikenali</td>
+</tr>
+<tr>
+<td><code>RATA - RATA</code></td>
+<td>Dikenali</td>
+</tr>
+<tr>
+<td><code>RATA-RATA</code></td>
+<td>Tidak dikenali sebagai header wajib</td>
+</tr>
+</tbody>
+</table>
+<p>Nama header tetap harus sesuai setelah proses normalisasi. Perubahan susunan kata atau tanda baca dapat menyebabkan header tidak dikenali.</p>
+<h3 id="23-contoh-header-yang-benar">2.3 Contoh Header yang Benar</h3>
+<table>
+<thead>
+<tr>
+<th>NAMA LENGKAP</th>
+<th>ASAL INSTITUSI</th>
+<th>BATCH</th>
+<th style="text-align: right;">KEHADIRAN (%)</th>
+<th style="text-align: right;">RATA - RATA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Andi Pratama</td>
+<td>INSTITUSI ABC</td>
+<td>Batch 1</td>
+<td style="text-align: right;">85%</td>
+<td style="text-align: right;">56</td>
+</tr>
+<tr>
+<td>Siti Rahma</td>
+<td>INSTITUSI ABC</td>
+<td>Batch 1</td>
+<td style="text-align: right;">75%</td>
+<td style="text-align: right;">52</td>
+</tr>
+<tr>
+<td>Budi Santoso</td>
+<td>INSTITUSI ABC</td>
+<td>Batch 2</td>
+<td style="text-align: right;">90%</td>
+<td style="text-align: right;">60</td>
+</tr>
+</tbody>
+</table>
+<h3 id="24-contoh-header-yang-salah">2.4 Contoh Header yang Salah</h3>
+<table>
+<thead>
+<tr>
+<th>NAMA PESERTA</th>
+<th>ASAL INSTITUSI</th>
+<th>BATCH</th>
+<th style="text-align: right;">ABSENSI</th>
+<th style="text-align: right;">RATA-RATA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Andi Pratama</td>
+<td>INSTITUSI ABC</td>
+<td>Batch 1</td>
+<td style="text-align: right;">85%</td>
+<td style="text-align: right;">56</td>
+</tr>
+</tbody>
+</table>
+<p>Contoh tersebut tidak sesuai karena beberapa nama header wajib telah diubah:</p>
+<ul>
+<li><code>NAMA LENGKAP</code> menjadi <code>NAMA PESERTA</code>.</li>
+<li><code>KEHADIRAN (%)</code> menjadi <code>ABSENSI</code>.</li>
+<li><code>RATA - RATA</code> menjadi <code>RATA-RATA</code>.</li>
+</ul>
+<p>Sistem tidak dapat menganggap nama-nama tersebut sebagai pengganti header wajib.</p>
+<h2 id="3-format-kolom-to">3. Format Kolom TO</h2>
+<p>Kolom TO digunakan untuk menghitung jumlah TO yang telah dikerjakan dan total TO aktif pada setiap batch.</p>
+<p>Karena jumlah TO dapat berbeda pada setiap batch, sistem tidak menggunakan jumlah kolom TO yang tetap. Sistem mengenali kolom berdasarkan pola nama header dan memeriksa keberadaan nilainya pada batch terkait.</p>
+<h3 id="31-nama-kolom-yang-dikenali">3.1 Nama Kolom yang Dikenali</h3>
+<p>Sistem mengenali kolom berikut:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">No.</th>
+<th>Pola Header</th>
+<th>Contoh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td><code>SCORE PRE-TEST</code></td>
+<td><code>SCORE PRE-TEST</code></td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td>Awalan <code>POST TEST</code></td>
+<td><code>POST TEST 1</code>, <code>POST TEST 2</code></td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td>Awalan <code>MT</code></td>
+<td><code>MT 1</code>, <code>MT 2</code>, <code>MT 3</code></td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td>Awalan <code>SCORE TO</code></td>
+<td><code>SCORE TO 25 MEI</code>, <code>SCORE TO 8 JULI</code></td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td>Awalan <code>TO INTENSIF</code></td>
+<td><code>TO INTENSIF 1</code>, <code>TO INTENSIF 2</code></td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td><code>FINAL PREPARATION</code></td>
+<td><code>FINAL PREPARATION</code></td>
+</tr>
+</tbody>
+</table>
+<p>Pengenalan nama kolom dilakukan setelah normalisasi spasi dan huruf besar/kecil.</p>
+<h3 id="32-cara-sistem-mengenali-to-aktif">3.2 Cara Sistem Mengenali TO Aktif</h3>
+<p>Sistem tidak langsung menganggap semua kolom dengan pola TO sebagai TO aktif.</p>
+<p>Proses identifikasi dilakukan melalui beberapa tahapan:</p>
+<ol>
+<li>Sistem membaca nama header setiap kolom.</li>
+<li>Sistem memeriksa apakah nama header sesuai dengan pola TO yang dikenali.</li>
+<li>Sistem memeriksa data peserta pada batch yang sedang dianalisis.</li>
+<li>Kolom yang memiliki nilai untuk peserta pada batch tersebut dianggap sebagai kolom TO aktif.</li>
+<li>Kolom yang tidak memiliki nilai pada batch tersebut tidak dihitung sebagai TO aktif.</li>
+</ol>
+<p>Dengan mekanisme ini, total TO aktif dapat berbeda antara satu batch dengan batch lainnya.</p>
+<h3 id="33-contoh-format-kolom-to-yang-benar">3.3 Contoh Format Kolom TO yang Benar</h3>
+<table>
+<thead>
+<tr>
+<th>NAMA LENGKAP</th>
+<th>BATCH</th>
+<th style="text-align: right;">SCORE PRE-TEST</th>
+<th style="text-align: right;">MT 1</th>
+<th style="text-align: right;">MT 2</th>
+<th style="text-align: right;">SCORE TO 25 MEI</th>
+<th style="text-align: right;">POST TEST 1</th>
+<th style="text-align: right;">FINAL PREPARATION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Andi Pratama</td>
+<td>Batch 1</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">65</td>
+</tr>
+<tr>
+<td>Siti Rahma</td>
+<td>Batch 1</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">52</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">60</td>
+</tr>
+<tr>
+<td>Budi Santoso</td>
+<td>Batch 2</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">70</td>
+</tr>
+</tbody>
+</table>
+<p>Pada contoh tersebut, sistem memeriksa keberadaan nilai berdasarkan masing-masing batch.</p>
+<p>Misalnya, kolom <code>MT 2</code> memiliki nilai pada Batch 1, tetapi tidak memiliki nilai pada Batch 2. Oleh karena itu, kolom tersebut dapat menjadi TO aktif untuk Batch 1, tetapi tidak untuk Batch 2.</p>
+<h3 id="34-contoh-nama-kolom-to-yang-salah">3.4 Contoh Nama Kolom TO yang Salah</h3>
+<table>
+<thead>
+<tr>
+<th>Nama Header</th>
+<th>Keterangan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PRETEST</code></td>
+<td>Tidak sesuai dengan nama <code>SCORE PRE-TEST</code>.</td>
+</tr>
+<tr>
+<td><code>POSTTEST 1</code></td>
+<td>Tidak sesuai dengan awalan <code>POST TEST</code>.</td>
+</tr>
+<tr>
+<td><code>MT1</code></td>
+<td>Tidak sesuai dengan awalan <code>MT</code>.</td>
+</tr>
+<tr>
+<td><code>NILAI TO 1</code></td>
+<td>Tidak sesuai dengan awalan <code>SCORE TO</code>.</td>
+</tr>
+<tr>
+<td><code>INTENSIF 1</code></td>
+<td>Tidak sesuai dengan awalan <code>TO INTENSIF</code>.</td>
+</tr>
+<tr>
+<td><code>FINAL PREP</code></td>
+<td>Tidak sesuai dengan nama <code>FINAL PREPARATION</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>Penggunaan nama kolom yang tidak sesuai dengan pola pengenalan dapat menyebabkan kolom tersebut tidak dihitung sebagai TO aktif.</p>
+<h2 id="4-format-kolom-kehadiran">4. Format Kolom Kehadiran</h2>
+<p>Kolom kehadiran digunakan untuk mengetahui persentase kehadiran setiap peserta.</p>
+<p>Sistem mengenali kolom kehadiran menggunakan header wajib:</p>
+<div class="highlight"><pre><span></span><code>KEHADIRAN (%)
+</code></pre></div>
+<p>Nilai pada kolom tersebut digunakan dalam proses analisis absensi.</p>
+<h3 id="41-format-nilai-kehadiran">4.1 Format Nilai Kehadiran</h3>
+<p>Nilai kehadiran dapat ditulis dalam bentuk angka maupun persentase.</p>
+<p>Contoh:</p>
+<table>
+<thead>
+<tr>
+<th>NAMA LENGKAP</th>
+<th style="text-align: right;">KEHADIRAN (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Andi Pratama</td>
+<td style="text-align: right;">85</td>
+</tr>
+<tr>
+<td>Siti Rahma</td>
+<td style="text-align: right;">75%</td>
+</tr>
+<tr>
+<td>Budi Santoso</td>
+<td style="text-align: right;">39,5%</td>
+</tr>
+<tr>
+<td>Dewi Anggraini</td>
+<td style="text-align: right;">40</td>
+</tr>
+</tbody>
+</table>
+<p>Sistem memiliki fungsi pengolahan angka yang dapat menangani:</p>
+<ul>
+<li>Angka desimal.</li>
+<li>Pemisah desimal berupa koma.</li>
+<li>Simbol persen (<code>%</code>).</li>
+<li>Nilai kosong.</li>
+<li>Nilai hasil formula yang tidak dapat dikonversi menjadi angka.</li>
+</ul>
+<p>Nilai kosong atau nilai yang tidak dapat dikonversi akan diperlakukan sebagai nilai yang tidak tersedia oleh fungsi pembacaan angka.</p>
+<p><strong>Catatan:</strong> Nilai kehadiran harus menggunakan angka persentase, bukan teks keterangan seperti <code>Hadir</code>, <code>Tidak Hadir</code>, atau <code>Baik</code>.</p>
+<h2 id="5-contoh-struktur-spreadsheet-yang-benar">5. Contoh Struktur Spreadsheet yang Benar</h2>
+<p>Berikut merupakan contoh struktur spreadsheet yang mengikuti ketentuan sistem.</p>
+<h3 id="51-judul-laporan">5.1 Judul Laporan</h3>
+<div class="highlight"><pre><span></span><code>LAPORAN PERIODE 2 2026 KERJASAMA INSTITUSI ABC DAN APPSKEP
+</code></pre></div>
+<h3 id="52-tabel-data-peserta">5.2 Tabel Data Peserta</h3>
+<table>
+<thead>
+<tr>
+<th>NAMA LENGKAP</th>
+<th>ASAL INSTITUSI</th>
+<th>BATCH</th>
+<th style="text-align: right;">SCORE PRE-TEST</th>
+<th style="text-align: right;">MT 1</th>
+<th style="text-align: right;">MT 2</th>
+<th style="text-align: right;">SCORE TO 25 MEI</th>
+<th style="text-align: right;">POST TEST 1</th>
+<th style="text-align: right;">FINAL PREPARATION</th>
+<th style="text-align: right;">KEHADIRAN (%)</th>
+<th style="text-align: right;">RATA - RATA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Andi Pratama</td>
+<td>INSTITUSI ABC</td>
+<td>Batch 1</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">85</td>
+<td style="text-align: right;">56</td>
+</tr>
+<tr>
+<td>Siti Rahma</td>
+<td>INSTITUSI ABC</td>
+<td>Batch 1</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">48</td>
+</tr>
+<tr>
+<td>Budi Santoso</td>
+<td>INSTITUSI ABC</td>
+<td>Batch 1</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">75</td>
+<td style="text-align: right;">53</td>
+</tr>
+<tr>
+<td>Dewi Anggraini</td>
+<td>INSTITUSI ABC</td>
+<td>Batch 2</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">68</td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">60</td>
+</tr>
+</tbody>
+</table>
+<h3 id="53-keterangan">5.3 Keterangan</h3>
+<p>Contoh tersebut memenuhi ketentuan karena:</p>
+<ol>
+<li>Judul memuat periode, tahun, dan institusi sesuai pola metadata.</li>
+<li>Lima header wajib tersedia.</li>
+<li>Nama kolom TO mengikuti pola yang dikenali sistem.</li>
+<li>Kolom kehadiran menggunakan header <code>KEHADIRAN (%)</code>.</li>
+<li>Data peserta memiliki identitas batch.</li>
+<li>Beberapa kolom TO kosong karena jumlah TO aktif dapat berbeda antarbatch.</li>
+</ol>
+<h2 id="6-contoh-struktur-spreadsheet-yang-salah">6. Contoh Struktur Spreadsheet yang Salah</h2>
+<p>Berikut merupakan contoh struktur yang tidak sesuai dengan ketentuan sistem.</p>
+<h3 id="61-judul-laporan-tidak-sesuai">6.1 Judul Laporan Tidak Sesuai</h3>
+<div class="highlight"><pre><span></span><code>LAPORAN UKOM INSTITUSI ABC TAHUN 2026
+</code></pre></div>
+<p><strong>Permasalahan:</strong> Judul tidak memuat pola <code>PERIODE [angka] [tahun]</code> dan tidak memiliki pemisah metadata institusi menggunakan <code>KERJASAMA</code> dan <code>DAN</code>.</p>
+<h3 id="62-header-wajib-tidak-sesuai">6.2 Header Wajib Tidak Sesuai</h3>
+<table>
+<thead>
+<tr>
+<th>NAMA PESERTA</th>
+<th>ASAL INSTITUSI</th>
+<th>BATCH</th>
+<th style="text-align: right;">ABSENSI</th>
+<th style="text-align: right;">RATA-RATA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Andi Pratama</td>
+<td>INSTITUSI ABC</td>
+<td>Batch 1</td>
+<td style="text-align: right;">85</td>
+<td style="text-align: right;">56</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Permasalahan:</strong> Nama beberapa header tidak sesuai dengan header wajib yang dicari sistem.</p>
+<h3 id="63-nama-kolom-to-tidak-sesuai">6.3 Nama Kolom TO Tidak Sesuai</h3>
+<table>
+<thead>
+<tr>
+<th>NAMA LENGKAP</th>
+<th>BATCH</th>
+<th style="text-align: right;">PRETEST</th>
+<th style="text-align: right;">MT1</th>
+<th style="text-align: right;">POSTTEST 1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Andi Pratama</td>
+<td>Batch 1</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">60</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Permasalahan:</strong> Nama kolom TO tidak mengikuti pola pengenalan yang digunakan sistem.</p>
+<h3 id="64-format-nilai-tidak-sesuai">6.4 Format Nilai Tidak Sesuai</h3>
+<table>
+<thead>
+<tr>
+<th>NAMA LENGKAP</th>
+<th>KEHADIRAN (%)</th>
+<th>RATA - RATA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Andi Pratama</td>
+<td>Delapan Puluh</td>
+<td>Lima Puluh Enam</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Permasalahan:</strong> Nilai kehadiran dan rata-rata tidak menggunakan format angka sehingga tidak dapat diproses sebagai nilai numerik.</p>
+<h2 id="7-catatan-sebelum-spreadsheet-diproses">7. Catatan Sebelum Spreadsheet Diproses</h2>
+<p>Sebelum data diproses melalui Sistem Analisis UKOM, pastikan spreadsheet memenuhi ketentuan berikut:</p>
+<ul>
+<li>Judul laporan memuat periode dan tahun.</li>
+<li>Judul laporan memuat <code>KERJASAMA</code> dan <code>DAN</code> untuk identifikasi institusi.</li>
+<li>Header <code>NAMA LENGKAP</code> tersedia.</li>
+<li>Header <code>ASAL INSTITUSI</code> tersedia.</li>
+<li>Header <code>BATCH</code> tersedia.</li>
+<li>Header <code>KEHADIRAN (%)</code> tersedia.</li>
+<li>Header <code>RATA - RATA</code> tersedia.</li>
+<li>Nama kolom TO mengikuti pola yang dikenali sistem.</li>
+<li>Nilai kehadiran dan rata-rata menggunakan format angka.</li>
+<li>Data peserta memiliki batch yang sesuai.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Kembali ke atas
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.sections", "navigation.top", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Tersalin ke clipboard", "clipboard.copy": "Salin ke clipboard", "search.result.more.one": "1 lagi di halaman ini", "search.result.more.other": "# lagi di halaman ini", "search.result.none": "Tidak ada dokumen yang sesuai", "search.result.one": "1 dokumen ditemukan", "search.result.other": "# dokumen ditemukan", "search.result.placeholder": "Ketik untuk mulai pencarian", "search.result.term.missing": "Tidak ada", "select.version": "Pilih versi"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

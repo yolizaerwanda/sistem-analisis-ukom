@@ -1,0 +1,1160 @@
+
+<!doctype html>
+<html lang="id" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Dokumentasi penggunaan dan teknis Sistem Analisis UKOM">
+      
+      
+      
+      
+        <link rel="prev" href="../spreadsheet-format/">
+      
+      
+        <link rel="next" href="../architecture/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Panduan Pengguna - Dokumentasi Sistem Analisis UKOM</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#panduan-pengguna" class="md-skip">
+          Lewati ke isi
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Dokumentasi Sistem Analisis UKOM" class="md-header__button md-logo" aria-label="Dokumentasi Sistem Analisis UKOM" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Dokumentasi Sistem Analisis UKOM
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Panduan Pengguna
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Aktifkan mode gelap"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Aktifkan mode gelap" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Aktifkan mode terang"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Aktifkan mode terang" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Cari" placeholder="Cari" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Cari">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Kosongkan" aria-label="Kosongkan" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Mempersiapkan pencarian
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigasi" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Dokumentasi Sistem Analisis UKOM" class="md-nav__button md-logo" aria-label="Dokumentasi Sistem Analisis UKOM" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Dokumentasi Sistem Analisis UKOM
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Beranda
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Instalasi Sistem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../configuration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Konfigurasi Sistem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../spreadsheet-format/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Format Spreadsheet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Panduan Pengguna
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Panduan Pengguna
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Daftar isi">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Daftar isi
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-login-dan-logout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Login dan Logout
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Login dan Logout">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-login" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Login
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-logout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Logout
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-memperbarui-hasil-analisis-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Memperbarui Hasil Analisis Data
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-melihat-hasil-analisis-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Melihat Hasil Analisis Data
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Melihat Hasil Analisis Data">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-memilih-parameter-analisis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Memilih Parameter Analisis
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-melihat-persentase-kehadiran" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Melihat Persentase Kehadiran
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-melihat-pelaksanaan-to" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Melihat Pelaksanaan TO
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-mengatur-ulang-parameter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 Mengatur Ulang Parameter
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-menyalin-dan-mengunduh-hasil-analisis-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Menyalin dan Mengunduh Hasil Analisis Data
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Menyalin dan Mengunduh Hasil Analisis Data">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-menyalin-hasil-analisis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Menyalin Hasil Analisis
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-mengunduh-hasil-analisis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Mengunduh Hasil Analisis
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arsitektur Sistem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Model Data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../process-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Alur Proses
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../business-rule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Aturan Bisnis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../routes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Daftar Rute
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../limitations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Keterbatasan Sistem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Daftar isi">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Daftar isi
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-login-dan-logout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Login dan Logout
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Login dan Logout">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-login" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Login
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-logout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Logout
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-memperbarui-hasil-analisis-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Memperbarui Hasil Analisis Data
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-melihat-hasil-analisis-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Melihat Hasil Analisis Data
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Melihat Hasil Analisis Data">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-memilih-parameter-analisis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Memilih Parameter Analisis
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-melihat-persentase-kehadiran" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Melihat Persentase Kehadiran
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-melihat-pelaksanaan-to" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Melihat Pelaksanaan TO
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-mengatur-ulang-parameter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 Mengatur Ulang Parameter
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-menyalin-dan-mengunduh-hasil-analisis-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Menyalin dan Mengunduh Hasil Analisis Data
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Menyalin dan Mengunduh Hasil Analisis Data">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-menyalin-hasil-analisis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Menyalin Hasil Analisis
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-mengunduh-hasil-analisis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Mengunduh Hasil Analisis
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="panduan-pengguna"><strong>Panduan Pengguna</strong></h1>
+<p>Halaman ini menjelaskan langkah-langkah penggunaan Sistem Analisis UKOM bagi pengguna yaitu Head of UKOM. Panduan mencakup proses login dan logout, memperbarui hasil analisis, melihat hasil berdasarkan parameter tertentu, serta menyalin dan mengunduh hasil analisis.</p>
+<h2 id="1-login-dan-logout">1. Login dan Logout</h2>
+<h3 id="11-login">1.1 Login</h3>
+<p>Untuk mengakses Sistem Analisis UKOM, pengguna harus melakukan login terlebih dahulu.</p>
+<p>Langkah-langkah login:</p>
+<ol>
+<li>Buka alamat Sistem Analisis UKOM melalui browser.</li>
+<li>Sistem menampilkan halaman login.</li>
+<li>Masukkan <strong>Username</strong> dan <strong>Password</strong> pada kolom yang tersedia.</li>
+<li>Klik tombol <strong>Masuk</strong>.</li>
+<li>
+<p>Jika username dan password benar, sistem akan mengarahkan pengguna ke halaman utama atau dashboard analisis.</p>
+<p><img alt="Halaman Login" src="../assets/images/login-page.png" /></p>
+<p><small>Gambar 1. Halaman login Sistem Analisis UKOM.</small></p>
+</li>
+</ol>
+<h3 id="12-logout">1.2 Logout</h3>
+<p>Untuk mengakhiri sesi penggunaan sistem, pengguna dapat melakukan logout.</p>
+<p>Langkah-langkah logout:</p>
+<ol>
+<li>Pastikan sedang berada di halaman utama sistem.</li>
+<li>Klik tombol <strong>Log out</strong>.</li>
+<li>Sistem akan mengakhiri sesi pengguna.</li>
+<li>
+<p>Sistem mengarahkan pengguna kembali ke halaman login.</p>
+<p><img alt="Tombol Logout" src="../assets/images/logout-button.png" /></p>
+<p><small>Gambar 2. Tombol logout pada sistem.</small></p>
+</li>
+</ol>
+<h2 id="2-memperbarui-hasil-analisis-data">2. Memperbarui Hasil Analisis Data</h2>
+<p>Fitur <strong>Proses Analisis</strong> digunakan untuk mengambil data dari spreadsheet dan memperbarui hasil analisis yang tersimpan di dalam sistem.</p>
+<p>Langkah-langkah memperbarui hasil analisis:</p>
+<ol>
+<li>Pastikan sudah berhasil login.</li>
+<li>
+<p>Klik tombol <strong>Proses Analisis</strong>.</p>
+<p><img alt="Tombol Proses Analisis" src="../assets/images/analysis-process.png" /></p>
+<p><small>Gambar 3. Tombol Proses Analisis.</small></p>
+</li>
+<li>
+<p>Sistem menampilkan jendela konfirmasi untuk memastikan pengguna ingin memproses seluruh data.</p>
+<p><img alt="Konfirmasi Proses Analisis" src="../assets/images/analysis-process-confirmation.png" /></p>
+<p><small>Gambar 4. Jendela konfirmasi proses analisis.</small></p>
+</li>
+<li>
+<p>Klik tombol <strong>Ya</strong> untuk melanjutkan proses analisis.</p>
+</li>
+<li>Jika tidak ingin melanjutkan, klik tombol <strong>Batal</strong>.</li>
+<li>
+<p>Setelah proses selesai, sistem menampilkan notifikasi yang menunjukkan apakah proses analisis berhasil atau mengalami kegagalan.</p>
+<p><img alt="Notifikasi Proses Analisis" src="../assets/images/analysis-process-notification.png" /></p>
+<p><small>Gambar 5. Notifikasi hasil proses analisis.</small></p>
+</li>
+</ol>
+<p><strong>Catatan:</strong> Pastikan data pada spreadsheet sudah diperbarui sebelum menjalankan proses analisis agar hasil yang tersimpan di sistem sesuai dengan data terbaru.</p>
+<h2 id="3-melihat-hasil-analisis-data">3. Melihat Hasil Analisis Data</h2>
+<p>Fitur hasil analisis digunakan untuk menampilkan data peserta bimbingan belajar UKOM berdasarkan parameter yang dipilih.</p>
+<p>Sebelum melihat hasil analisis, pastikan pengguna sudah login dan data telah berhasil diproses.</p>
+<h3 id="31-memilih-parameter-analisis">3.1 Memilih Parameter Analisis</h3>
+<p>Langkah-langkah memilih parameter:</p>
+<ol>
+<li>Buka halaman utama analisis.</li>
+<li>Pilih parameter yang tersedia sesuai dengan data yang ingin ditampilkan.</li>
+<li>Pastikan seluruh parameter yang diperlukan sudah dipilih.</li>
+<li>Klik tombol <strong>Terapkan</strong>.</li>
+<li>Sistem akan menampilkan hasil analisis berdasarkan parameter yang dipilih.</li>
+</ol>
+<p>Parameter yang digunakan meliputi:</p>
+<ul>
+<li><strong>Tahun:</strong> memilih tahun laporan.</li>
+<li><strong>Periode:</strong> memilih periode laporan.</li>
+<li><strong>Asal Institusi:</strong> memilih institusi yang bekerja sama.</li>
+<li>
+<p><strong>Batch:</strong> memilih batch peserta yang ingin dianalisis.</p>
+<p><img alt="Filter Hasil Analisis" src="../assets/images/analysis-filter.png" /></p>
+<p><small>Gambar 6. Filter parameter hasil analisis.</small></p>
+</li>
+</ul>
+<h3 id="32-melihat-persentase-kehadiran">3.2 Melihat Persentase Kehadiran</h3>
+<p>Menu <strong>Persentase Kehadiran</strong> digunakan untuk melihat peserta yang memenuhi kriteria analisis kehadiran.</p>
+<p>Langkah-langkah melihat hasil analisis kehadiran:</p>
+<ol>
+<li>Pastikan parameter analisis sudah diterapkan.</li>
+<li>Pilih menu <strong>Persentase Kehadiran</strong>.</li>
+<li>
+<p>Sistem menampilkan data peserta sesuai dengan hasil analisis kehadiran.</p>
+<p><img alt="Hasil Persentase Kehadiran" src="../assets/images/attendance-percentage.png" /></p>
+<p><small>Gambar 7. Tampilan hasil analisis persentase kehadiran.</small></p>
+</li>
+</ol>
+<h3 id="33-melihat-pelaksanaan-to">3.3 Melihat Pelaksanaan TO</h3>
+<p>Menu <strong>Pelaksanaan TO</strong> digunakan untuk melihat hasil analisis pengerjaan Try Out (TO) peserta.</p>
+<p>Langkah-langkah melihat hasil analisis pengerjaan TO:</p>
+<ol>
+<li>Pastikan parameter analisis sudah diterapkan.</li>
+<li>Pilih menu <strong>Pelaksanaan TO</strong>.</li>
+<li>
+<p>Sistem menampilkan data peserta berdasarkan hasil analisis pengerjaan TO.</p>
+<p><img alt="Hasil Pelaksanaan TO" src="../assets/images/to-implementation.png" /></p>
+<p><small>Gambar 8. Tampilan hasil analisis pelaksanaan TO.</small></p>
+</li>
+</ol>
+<h3 id="34-mengatur-ulang-parameter">3.4 Mengatur Ulang Parameter</h3>
+<p>Jika pengguna ingin menghapus seluruh parameter yang telah dipilih, gunakan tombol <strong>Reset</strong>.</p>
+<p>Langkah-langkah reset parameter:</p>
+<ol>
+<li>Klik tombol <strong>Reset</strong> pada bagian filter.</li>
+<li>Sistem menghapus pilihan parameter yang telah diterapkan.</li>
+<li>
+<p>Pengguna dapat memilih kembali parameter analisis yang diinginkan.</p>
+<p><img alt="Tombol Reset" src="../assets/images/reset-filter.png" /></p>
+<p><small>Gambar 9. Tombol Reset pada filter analisis.</small></p>
+</li>
+</ol>
+<h2 id="4-menyalin-dan-mengunduh-hasil-analisis-data">4. Menyalin dan Mengunduh Hasil Analisis Data</h2>
+<p>Sistem menyediakan fitur untuk menyalin dan mengunduh hasil analisis. Pastikan data sudah berhasil diproses dan parameter analisis sudah diterapkan sebelum menggunakan fitur ini.</p>
+<h3 id="41-menyalin-hasil-analisis">4.1 Menyalin Hasil Analisis</h3>
+<p>Fitur <strong>Salin</strong> digunakan untuk menyalin hasil analisis yang sedang ditampilkan.</p>
+<p>Langkah-langkah menyalin hasil analisis:</p>
+<ol>
+<li>Pastikan hasil analisis sudah ditampilkan sesuai parameter yang dipilih.</li>
+<li>Buka bagian hasil analisis yang ingin disalin.</li>
+<li>Klik tombol <strong>Salin</strong>.</li>
+<li>Sistem menampilkan notifikasi yang menunjukkan hasil analisis berhasil disalin.</li>
+<li>
+<p>Hasil analisis dapat ditempelkan pada dokumen laporan yang diperlukan.</p>
+<p><img alt="Tombol Salin" src="../assets/images/copy-button.png" /></p>
+<p><small>Gambar 10. Tombol Salin pada hasil analisis.</small></p>
+<p><img alt="Tombol Salin" src="../assets/images/copy-results-notification.png" /></p>
+<p><small>Gambar 11. Notifikasi Salin pada hasil analisis.</small></p>
+<p><img alt="Tombol Salin" src="../assets/images/copy-results.png" /></p>
+<p><small>Gambar 12. Hasil Salin pada hasil analisis.</small></p>
+</li>
+</ol>
+<h3 id="42-mengunduh-hasil-analisis">4.2 Mengunduh Hasil Analisis</h3>
+<p>Fitur <strong>Unduh Semua</strong> digunakan untuk mengunduh hasil analisis. Pengguna dapat memilih untuk mengunduh seluruh hasil atau salah satu jenis hasil analisis.</p>
+<p>Langkah-langkah mengunduh hasil analisis:</p>
+<ol>
+<li>Pastikan hasil analisis sudah tersedia.</li>
+<li>Klik tombol <strong>Unduh</strong>.</li>
+<li>Sistem menampilkan pilihan hasil analisis yang dapat diunduh.</li>
+<li>Pilih <strong>Semua Gambar (ZIP)</strong> jika ingin mengunduh seluruh hasil analisis.</li>
+<li>Jika hanya ingin mengunduh salah satu hasil analisis, pilih jenis hasil yang diinginkan, misalnya <strong>Pelaksanaan TO</strong>.</li>
+<li>
+<p>Sistem akan memproses unduhan sesuai pilihan pengguna.</p>
+<p><img alt="Pilihan Unduh Hasil Analisis" src="../assets/images/download-options.png" /></p>
+<p><small>Gambar 13. Pilihan jenis hasil analisis yang akan diunduh.</small></p>
+<p><img alt="Hasil Unduhan" src="../assets/images/downloaded-results.png" /></p>
+<p><small>Gambar 14.  Hasil unduhan analisis.</small></p>
+</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Kembali ke atas
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.sections", "navigation.top", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Tersalin ke clipboard", "clipboard.copy": "Salin ke clipboard", "search.result.more.one": "1 lagi di halaman ini", "search.result.more.other": "# lagi di halaman ini", "search.result.none": "Tidak ada dokumen yang sesuai", "search.result.one": "1 dokumen ditemukan", "search.result.other": "# dokumen ditemukan", "search.result.placeholder": "Ketik untuk mulai pencarian", "search.result.term.missing": "Tidak ada", "select.version": "Pilih versi"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
