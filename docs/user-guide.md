@@ -27,7 +27,7 @@ Untuk mengakhiri sesi penggunaan sistem, pengguna dapat melakukan logout.
 Langkah-langkah logout:
 
 1. Pastikan sedang berada di halaman utama sistem.
-2. Klik tombol **Logout**.
+2. Klik tombol **Log out**.
 3. Sistem akan mengakhiri sesi pengguna.
 4. Sistem mengarahkan pengguna kembali ke halaman login.
 
@@ -41,7 +41,7 @@ Fitur **Proses Analisis** digunakan untuk mengambil data dari spreadsheet dan me
 
 Langkah-langkah memperbarui hasil analisis:
 
-1. Pastikan Anda sudah berhasil login.
+1. Pastikan sudah berhasil login.
 2. Klik tombol **Proses Analisis**.
 
       ![Tombol Proses Analisis](assets/images/analysis-process.png)
@@ -68,7 +68,7 @@ Langkah-langkah memperbarui hasil analisis:
 
 Fitur hasil analisis digunakan untuk menampilkan data peserta bimbingan belajar UKOM berdasarkan parameter yang dipilih.
 
-Sebelum melihat hasil analisis, pastikan Anda sudah login dan data telah berhasil diproses.
+Sebelum melihat hasil analisis, pastikan pengguna sudah login dan data telah berhasil diproses.
 
 ### 3.1 Memilih Parameter Analisis
 
@@ -84,8 +84,8 @@ Parameter yang digunakan meliputi:
 
 - **Tahun:** memilih tahun laporan.
 - **Periode:** memilih periode laporan.
-- **Institusi:** memilih institusi yang bekerja sama.
-- **Batch Bimbel:** memilih batch peserta yang ingin dianalisis.
+- **Asal Institusi:** memilih institusi yang bekerja sama.
+- **Batch:** memilih batch peserta yang ingin dianalisis.
 
       ![Filter Hasil Analisis](assets/images/analysis-filter.png)
 
@@ -121,7 +121,7 @@ Langkah-langkah melihat hasil analisis pengerjaan TO:
 
 ### 3.4 Mengatur Ulang Parameter
 
-Jika Anda ingin menghapus seluruh parameter yang telah dipilih, gunakan tombol **Reset**.
+Jika pengguna ingin menghapus seluruh parameter yang telah dipilih, gunakan tombol **Reset**.
 
 Langkah-langkah reset parameter:
 
@@ -163,16 +163,16 @@ Langkah-langkah menyalin hasil analisis:
 
 ### 4.2 Mengunduh Hasil Analisis
 
-Fitur **Unduh Semua** digunakan untuk mengunduh hasil analisis. Anda dapat memilih untuk mengunduh seluruh hasil atau salah satu jenis hasil analisis.
+Fitur **Unduh Semua** digunakan untuk mengunduh hasil analisis. Pengguna dapat memilih untuk mengunduh seluruh hasil atau salah satu jenis hasil analisis.
 
 Langkah-langkah mengunduh hasil analisis:
 
 1. Pastikan hasil analisis sudah tersedia.
-2. Klik tombol **Unduh Semua**.
+2. Klik tombol **Unduh**.
 3. Sistem menampilkan pilihan hasil analisis yang dapat diunduh.
-4. Pilih **Semua** jika ingin mengunduh seluruh hasil analisis.
+4. Pilih **Semua Gambar (ZIP)** jika ingin mengunduh seluruh hasil analisis.
 5. Jika hanya ingin mengunduh salah satu hasil analisis, pilih jenis hasil yang diinginkan, misalnya **Pelaksanaan TO**.
-6. Sistem akan memproses unduhan sesuai pilihan Anda.
+6. Sistem akan memproses unduhan sesuai pilihan pengguna.
 
       ![Pilihan Unduh Hasil Analisis](assets/images/download-options.png)
 

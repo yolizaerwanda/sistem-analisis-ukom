@@ -59,6 +59,10 @@ func main() {
 
 	router.Static("/static", "./static")
 
+	router.GET("/", func(c *gin.Context) {
+		c.Redirect(http.StatusFound, "/login")
+	})
+	
 	router.GET("/login", handlers.ShowLogin)
 	router.POST("/login", handlers.ProcessLogin)
 	router.GET("/logout", handlers.Logout)
